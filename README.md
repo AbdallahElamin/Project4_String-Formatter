@@ -1,7 +1,7 @@
 This is how to run the program :
 
 ```
-npm string-formatter.js
+node string-formatter.js
 ```
 
 And that's it.
